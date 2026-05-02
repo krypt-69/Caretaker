@@ -23,3 +23,4 @@ Node.js (v18 or higher)
 - npm or yarn
 - Expo Go app on your phone (iOS/Android)
 - Firebase project with existing tenant data
+# Caretaker
